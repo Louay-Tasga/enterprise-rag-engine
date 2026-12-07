@@ -1,6 +1,6 @@
 # Architecture and RAG pipeline
 
-Status: implemented source inspected and automated checks executed; local-model inference was not reproduced in this audit. Publication remains blocked until B2B code ownership is confirmed.
+Status: implemented source inspected and automated checks executed; local-model inference was not reproduced in this audit. The owner has confirmed publication rights for this standalone portfolio edition.
 
 ## Components and ownership
 

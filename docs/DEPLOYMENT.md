@@ -1,6 +1,6 @@
 # Deployment boundaries
 
-The portfolio candidate is not deployed. B2B ownership must be confirmed before source publication. The local run procedure is in the README and REPRODUCIBILITY.md.
+The portfolio candidate is not deployed. Publication rights for this standalone source edition were confirmed by the owner; deployment remains a separate operation. The local run procedure is in the README and REPRODUCIBILITY.md.
 
 Use one API worker, a dedicated data directory and protected environment file. Keep Ollama and database ports private. Production requires HTTPS, Secure cookies, an exact allowed origin, a reviewed reverse proxy and backups of both metadata and source files. Set demo access deliberately; never substitute real client documents into the public demo.
 

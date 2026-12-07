@@ -84,4 +84,4 @@ Phase 2 adds a reproducible lexical benchmark: 44 synthetic documents, 12 develo
 
 Next priorities: independent held-out questions, model/host benchmark runs, concurrency/load tests, and an indexed retrieval backend when corpus size warrants it.
 
-This is a prepared source candidate. Publication requires confirmation that the code is owned by the author and contains no restricted B2B implementation. No licence has been applied.
+This standalone portfolio edition excludes private client data and operational configuration. The owner has confirmed the rights to publish this edition. No code licence has been applied.
