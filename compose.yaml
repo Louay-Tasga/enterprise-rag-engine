@@ -1,0 +1,51 @@
+name: meridian-studio
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: meridian
+      POSTGRES_USER: meridian
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique database password}
+    volumes: ["metadata:/var/lib/postgresql/data"]
+    mem_limit: 512m
+    cpus: 1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meridian"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  api:
+    build: ./backend
+    environment:
+      RAG_DATABASE_URL: postgresql+psycopg://meridian:${POSTGRES_PASSWORD}@db:5432/meridian
+      RAG_DATA_DIR: /srv/data
+      RAG_OLLAMA_URL: http://host.docker.internal:11434
+      RAG_ORIGIN: ${RAG_ORIGIN:-http://127.0.0.1:3210}
+      RAG_SECURE_COOKIES: ${RAG_SECURE_COOKIES:-false}
+      RAG_DEMO_ENABLED: ${RAG_DEMO_ENABLED:-false}
+      RAG_GENERATION_MODEL: ${RAG_GENERATION_MODEL:-llama3.2:3b}
+      RAG_EMBEDDING_MODEL: ${RAG_EMBEDDING_MODEL:-nomic-embed-text:v1.5}
+      RAG_BOOKING_URL: ${RAG_BOOKING_URL:-}
+      RAG_MARKETING_URL: ${RAG_MARKETING_URL:-}
+      RAG_CONCURRENCY: 2
+    volumes: ["sources:/srv/data", "./demo:/srv/demo:ro", "./config:/srv/config:ro"]
+    depends_on:
+      db: {condition: service_healthy}
+    mem_limit: 2g
+    cpus: 2
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:3210:3210"]
+    depends_on: [api]
+    mem_limit: 512m
+    cpus: 1
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+volumes:
+  metadata:
+  sources:

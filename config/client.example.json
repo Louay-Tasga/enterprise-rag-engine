@@ -1,0 +1,11 @@
+{
+  "id": "acme",
+  "name": "Acme Engineering",
+  "assistant_name": "Knowledge assistant",
+  "welcome_message": "Your team's knowledge, within reach.",
+  "accent_color": "#26735c",
+  "logo_url": "",
+  "suggested_questions": ["What documents should a new employee review?", "Summarize the latest project status report."],
+  "knowledge_bases": ["Engineering", "Maintenance", "Operations", "Human Resources"],
+  "features": {"feedback": true, "roi_calculator": true}
+}

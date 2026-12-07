@@ -1,0 +1,11 @@
+{
+  "name": "rag-studio",
+  "private": true,
+  "scripts": {
+    "setup": "./scripts/setup.sh",
+    "dev": "./scripts/dev.sh",
+    "build": "npm --prefix frontend run build",
+    "test": "cd backend && .venv/bin/pytest -q && cd ../frontend && npm test",
+    "test:e2e": "npm --prefix frontend run test:e2e"
+  }
+}

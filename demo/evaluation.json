@@ -1,0 +1,85 @@
+[
+  {
+    "question": "What is the recommended maintenance interval for the HX-400 hydraulic pump?",
+    "expected_identifiers": [
+      "MNT-001",
+      "MNT-002"
+    ]
+  },
+  {
+    "question": "Compare the specifications of the HX-400 and HX-600 pumps.",
+    "expected_identifiers": [
+      "ENG-001",
+      "ENG-002",
+      "ENG-003"
+    ]
+  },
+  {
+    "question": "What changed between versions 2.1 and 3.0 of the maintenance policy?",
+    "expected_identifiers": [
+      "MNT-001"
+    ]
+  },
+  {
+    "question": "Summarize the latest equipment inspection report.",
+    "expected_identifiers": [
+      "MNT-005"
+    ]
+  },
+  {
+    "question": "Which projects are currently behind schedule?",
+    "expected_identifiers": [
+      "PRJ-001",
+      "PRJ-002",
+      "PRJ-003"
+    ]
+  },
+  {
+    "question": "What training is required for new maintenance technicians?",
+    "expected_identifiers": [
+      "HR-002",
+      "SAF-003"
+    ]
+  },
+  {
+    "question": "What documents should a new engineering employee review?",
+    "expected_identifiers": [
+      "HR-001",
+      "ENG-005"
+    ]
+  },
+  {
+    "question": "Which supplier offers the shortest lead time for replacement components?",
+    "expected_identifiers": [
+      "PUR-001",
+      "PUR-005"
+    ]
+  },
+  {
+    "question": "Summarize the main operational issues reported this quarter.",
+    "expected_identifiers": [
+      "OPS-005"
+    ]
+  },
+  {
+    "question": "Which documents describe the Atlas bracket change and its quality hold?",
+    "expected_identifiers": [
+      "PRJ-005",
+      "OPS-003"
+    ]
+  },
+  {
+    "question": "Is the MP-60 mounting plate compatible with the HX-400?",
+    "expected_identifiers": [
+      "ENG-001",
+      "ENG-004"
+    ]
+  },
+  {
+    "question": "Why is the CP-75 filter replacement pending?",
+    "expected_identifiers": [
+      "PUR-004",
+      "MNT-005"
+    ]
+  }
+]

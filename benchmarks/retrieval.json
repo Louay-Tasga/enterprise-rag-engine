@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "mode": "keyword-only",
+  "k": 6,
+  "documents": 44,
+  "chunks": 176,
+  "queries": 12,
+  "repetitions_per_query": 20,
+  "timed_requests": 240,
+  "hit_rate": 1,
+  "mean_support_recall": 0.8611111111111112,
+  "mrr": 0.8541666666666666,
+  "warm_latency_ms": {
+    "median": 10.102054000071803,
+    "p95": 11.987907000730047
+  },
+  "corpus_sha256": "fcef3d56efe8866be10d362f2bb050668fa2b5379d87bdc8ff19b9b0c4a24cb4",
+  "evaluation_sha256": "cb518354fe38816e0ce9889dc1cef862a11668361e5f3e0d594e7aa47d7a8bf8",
+  "environment": {
+    "python": "3.12.13",
+    "system": "Darwin",
+    "machine": "x86_64"
+  },
+  "cases": [
+    {
+      "question": "What is the recommended maintenance interval for the HX-400 hydraulic pump?",
+      "expected_identifiers": [
+        "MNT-001",
+        "MNT-002"
+      ],
+      "retrieved_identifiers": [
+        "ENG-001",
+        "ENG-001",
+        "ENG-002",
+        "MNT-001",
+        "ENG-002",
+        "ENG-001"
+      ],
+      "support_recall": 0.5,
+      "hit": true,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "question": "Compare the specifications of the HX-400 and HX-600 pumps.",
+      "expected_identifiers": [
+        "ENG-001",
+        "ENG-002",
+        "ENG-003"
+      ],
+      "retrieved_identifiers": [
+        "ENG-002",
+        "ENG-002",
+        "ENG-003",
+        "ENG-001",
+        "ENG-001",
+        "ENG-002"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What changed between versions 2.1 and 3.0 of the maintenance policy?",
+      "expected_identifiers": [
+        "MNT-001"
+      ],
+      "retrieved_identifiers": [
+        "MNT-001",
+        "MNT-001",
+        "MNT-001",
+        "MNT-001",
+        "MNT-001",
+        "HR-005"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "Summarize the latest equipment inspection report.",
+      "expected_identifiers": [
+        "MNT-005"
+      ],
+      "retrieved_identifiers": [
+        "MNT-006",
+        "MNT-005",
+        "MNT-005",
+        "MNT-006",
+        "MNT-005",
+        "MNT-005"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "Which projects are currently behind schedule?",
+      "expected_identifiers": [
+        "PRJ-001",
+        "PRJ-002",
+        "PRJ-003"
+      ],
+      "retrieved_identifiers": [
+        "PRJ-001",
+        "MNT-003",
+        "MNT-003",
+        "MNT-003",
+        "MNT-003",
+        "MNT-004"
+      ],
+      "support_recall": 0.3333333333333333,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What training is required for new maintenance technicians?",
+      "expected_identifiers": [
+        "HR-002",
+        "SAF-003"
+      ],
+      "retrieved_identifiers": [
+        "HR-002",
+        "SAF-003",
+        "MNT-001",
+        "HR-002",
+        "HR-001",
+        "HR-002"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What documents should a new engineering employee review?",
+      "expected_identifiers": [
+        "ENG-005",
+        "HR-001"
+      ],
+      "retrieved_identifiers": [
+        "HR-003",
+        "HR-001",
+        "HR-001",
+        "PRJ-007",
+        "HR-001",
+        "HR-001"
+      ],
+      "support_recall": 0.5,
+      "hit": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "Which supplier offers the shortest lead time for replacement components?",
+      "expected_identifiers": [
+        "PUR-001",
+        "PUR-005"
+      ],
+      "retrieved_identifiers": [
+        "PUR-001",
+        "PUR-005",
+        "PUR-001",
+        "PUR-001",
+        "PUR-001",
+        "PRJ-003"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "Summarize the main operational issues reported this quarter.",
+      "expected_identifiers": [
+        "OPS-005"
+      ],
+      "retrieved_identifiers": [
+        "OPS-005",
+        "OPS-005",
+        "OPS-005",
+        "OPS-005",
+        "SAF-001",
+        "ENG-004"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "Which documents describe the Atlas bracket change and its quality hold?",
+      "expected_identifiers": [
+        "OPS-003",
+        "PRJ-005"
+      ],
+      "retrieved_identifiers": [
+        "PRJ-005",
+        "PRJ-005",
+        "OPS-003",
+        "PRJ-007",
+        "PRJ-005",
+        "PRJ-005"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "Is the MP-60 mounting plate compatible with the HX-400?",
+      "expected_identifiers": [
+        "ENG-001",
+        "ENG-004"
+      ],
+      "retrieved_identifiers": [
+        "ENG-001",
+        "ENG-002",
+        "ENG-004",
+        "ENG-003",
+        "ENG-001",
+        "ENG-003"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "Why is the CP-75 filter replacement pending?",
+      "expected_identifiers": [
+        "MNT-005",
+        "PUR-004"
+      ],
+      "retrieved_identifiers": [
+        "MNT-005",
+        "ENG-007",
+        "MNT-004",
+        "ENG-004",
+        "PUR-004",
+        "PUR-001"
+      ],
+      "support_recall": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0
+    }
+  ],
+  "limitations": [
+    "Synthetic development queries, not independent held-out evidence.",
+    "Lexical BM25 path only; placeholder vectors are never used for ranking.",
+    "No LLM inference, semantic quality, tokens/sec or production throughput measured.",
+    "Single process and warm local SQLite cache."
+  ]
+}
